@@ -1,0 +1,40 @@
+body{
+  background-color: aliceblue;
+  font-style: oblique;
+  font-weight: bold;
+  margin: 0;
+  justify-content: center;
+  align-items: center;
+  height: 500px;
+flex-direction: column;
+display: flex;
+}
+
+.error{
+  text-align: center;
+  color: midnightblue;
+  margin-top: 150px;
+}
+.num{
+  color: #1E40AF;
+}
+.page {
+  display: flex;
+  flex-direction: column;
+  height: 500px;
+  align-items: center;
+}
+.page a {
+  
+  margin-top: 250px;
+text-align: center;
+background-color: darkblue;
+color: aliceblue;
+padding: 15px 20px;
+width: fit-content;
+align-items: center;
+border-radius: 20px;
+text-decoration: none;
+}
+  
+  
