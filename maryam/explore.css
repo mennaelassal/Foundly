@@ -1,0 +1,125 @@
+:root {                     /* عملت دي هنا عشان مجرد انده على اللون علاطول مش كل شوية اكتبه*/
+    --ice-blue: #EFF6FF;
+    --pale-blue: #DBEAFE;
+    --blue: #3B82F6;
+    --deep-blue: #1E40AF;
+    --background: #dfecfd;
+    --text: #1E293B;
+}
+
+
+body {
+    margin: 0;
+    background-color: var(--background);
+    color: var(--text);
+    font-style: oblique;
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    
+}
+
+.explore-hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #aacaf5;
+    padding: 30px;
+    border-radius: 20px;
+}
+
+.explore-toolbar{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;                   /* المفروض دة هيخلي الشاشة تنزل تحت بعض لما تصغر*/
+    margin: 20px;
+}
+
+.search-box{
+    min-width: 200px;
+    position: relative;
+}
+
+
+
+.hero-title {
+    color: var(--deep-blue);
+    margin-bottom: 10px ;
+}
+
+.hero-icon{
+    font-size: 80px;
+    color: var(--text);
+}
+
+.item-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.item-card {
+    background-color: #aacaf5;
+    border-radius: 15px;
+    overflow: hidden;                   /*عرفت ان دي بتخلي الصورة متطلعش برا البوكس بتاعها */
+}
+
+.item-image {
+    position: relative;
+}
+
+.item-img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+}
+
+.badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 8px;
+    border-radius: 15px;
+    color: #F8FAFC;
+
+}
+
+.lost {
+    background-color: #D8584B;
+}
+
+.found {
+    background-color: #52B948;
+}
+
+.card-body {
+    padding: 15px;
+}
+
+@media(max-width: 900px) {
+    .item-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 600px) {
+    .item-grid {
+        grid-template-columns: 1fr;
+
+    }
+
+    .explore-hero{
+        flex-direction: column;
+    }
+
+    .hero-icon{
+        font-size: 50px;
+    }
+}
+
+
+    
