@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Foundly modal</title>
+   <link rel="stylesheet" href="modal.css">
+</head>
+<body>
+ <div class="modal">
+   <div class="header">
+     <h3>add new item</h3>
+     <button type="button" class="close">×</button>
+   </div>
+   <form>
+     <div>
+       <label for="Item-name">Item name</label>
+     <input type="text" id="Item-name" required>
+     </div>
+     <div>
+        <label for="Description">Description</label>
+     <textarea id="Description" required cols="15" rows="4"></textarea>
+     </div>
+    <div>
+      <label for="item-image">Item image</label>
+     <input type="file" name="" id="item-image" accept="image/*" >
+    </div>
+    <div>
+     <label for="location">Location</label> 
+     <input type="text" id="location"required/>
+    </div>
+    <div>
+     <label for="item-type">Item type</label> 
+     <select id="item-type">
+       <option value="lost">Lost</option>
+       <option value="found">Found</option>
+     </select>
+    </div>
+    <div class="buttons">
+      <button type="submit">Add item</button>
+      <button type="button">Cancel</button>
+    </div>
+   </form>
+     
+   
+ </div>
+
+</body>
+
+</html>
