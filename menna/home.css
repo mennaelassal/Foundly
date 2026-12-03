@@ -1,0 +1,166 @@
+body{
+    background-color: #dfecfd;
+}
+
+.foundlylogo img{
+    width: 50px;
+}
+.navigaton_bar{
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+     
+
+}
+.foundlylogo{
+    align-items: center;
+    display: flex;
+    font-size: 27px;
+    font-weight: bolder;
+    color: rgb(56, 56, 139);
+}
+.objects{
+    display: flex;
+    gap: 50px;
+    font-size: 22px;
+    font-weight: bolder;
+    
+}
+.loginbutton{
+    border: 30px;
+}
+.objects a{
+    text-decoration: none;
+    color:  rgb(56, 56, 139);
+}
+.loginbutton{
+    border-radius: 50px;
+    padding: 15px 25px;
+    font-size: 17px;
+    color: #dfecfd ;
+    background-color:#1b2a4a;
+    font-weight: 700;
+    cursor: pointer;/* عشان لما اليوزر يروح بالماوس عليه يظهر ايد صغيره بدل السهم*/
+}
+.herosection{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 60px;
+    font-style: oblique;
+    font-size:x-large;
+    color:#1b2a4a ;
+    font-weight: 700;
+}
+.herosection img{
+    width: 550px;
+}
+.latestitems{
+    display: flex;
+    gap: 70px;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+#item_cards{
+    width: 300px;
+    background-color: #fffaf3;
+    border-radius: 30px;
+    overflow: hidden;
+}
+.card-img{
+    position: relative;
+    height: 190px;
+}
+.card-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.card-img span{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding:5px 14px ;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 700;
+}
+.card-img .Lost{
+    background: #ffd6d6;
+    color: black;
+}
+.card-img .Found{
+     background: #d6f5d6;
+    color:black;
+}
+.card-text{
+    padding: 15px;
+    background-color: #fffaf3;
+}
+.card-text h3{
+    margin: 0 0 8px 0;
+    font-size: 19px;
+}
+.card-text p{
+margin: 5px 0;
+color: #555;
+}
+/* Responsive للموبايل والتابلت */
+
+/* لما الشاشة تكون اصغر من 768 - يعني تابلت */
+@media (max-width: 768px) {
+
+    /* الناف بار ينزل تحت بعضه */
+    .navigaton_bar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    /* اللينكات تيجي في النص */
+    .objects {
+        gap: 15px;
+        font-size: 18px;
+    }
+
+    /* الصورة والكلام ينزلوا تحت بعض */
+    .herosection {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    /* الصورة تصغر */
+    .herosection img {
+        width: 300px;
+    }
+
+    /* الكروت تنزل تحت بعض */
+    .latestitems {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* الكارت ياخد الشاشة كلها */
+    #item_cards {
+        width: 90%;
+    }
+}
+
+/*لما الشاشة تكون اصغر من 480 - يعني موبايل */
+@media (max-width: 480px) {
+
+    /* الصورة تصغر اكتر */
+    .herosection img {
+        width: 220px;
+    }
+    /* الكلام يصغر شوية */
+    .herosection h1 {
+        font-size: 25px;
+    }
+    /* زرار اللوجن يصغر */
+    .loginbutton {
+        font-size: 15px;
+        padding: 10px 15px;
+    }
+}
